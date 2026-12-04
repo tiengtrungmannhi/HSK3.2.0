@@ -1,0 +1,11 @@
+/* bảng gõ chữ: không tự cân dòng khi đang gõ, giãn dòng đều */
+#slide .btext,#slide .btext *{text-wrap:wrap;text-wrap:stable;white-space:pre-wrap;text-align:left;line-height:1.7;word-break:normal;overflow-wrap:break-word;line-break:strict}
+#slide .btext{padding:8px 20px}
+#slide .btext div,#slide .btext p{margin:0}
+/* nút âm lượng ở thanh dưới */
+#foot .vol{display:flex;align-items:center;gap:8px;flex:none;font-weight:900;font-size:15px;color:#3F574D}
+#foot .vol button{width:36px;height:36px;border-radius:12px;background:#E7F0EA;color:#17362F;font-size:24px;font-weight:900;line-height:1;display:grid;place-items:center;padding:0;border:0;cursor:pointer}
+#foot .vol i{font-style:normal;min-width:46px}
+#foot .vol input{width:120px;height:10px;-webkit-appearance:none;appearance:none;border-radius:6px;background:linear-gradient(90deg,var(--f) var(--p,100%),#DCE8E1 var(--p,100%));cursor:pointer}
+#foot .vol input::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:20px;border-radius:50%;background:#fff;border:5px solid var(--f)}
+#foot .vol input::-moz-range-thumb{width:12px;height:12px;border-radius:50%;background:#fff;border:5px solid var(--f)}
