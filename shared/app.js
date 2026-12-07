@@ -544,7 +544,7 @@ const R = {
       const c = k.match(/^cards(\d)$/); if (c) return +c[1];
       const g = k.match(/^(gramx|pics)(\d)$/); if (g) return D.GRAM[+g[2]].after; const n = k.match(/^(listen|text|qa|retell)(\d)$/); if (n) return +n[2];
       if (["goals", "match", "warm2"].includes(k)) return 0; if (/^(act|saying|culture|review)/.test(k)) return 6; return 5; };
-    body.innerHTML = `<div class="score"><div class="paper"><h2 class="zh">学习小结</h2><small>HSK3 · 第 ${D.N} 课 · TIẾNG TRUNG NHẬT ANH</small>
+    body.innerHTML = `<div class="score"><div class="paper"><h2 class="zh">学习小结</h2><small>HSK3 · 第 ${D.N} 课 · TIẾNG TRUNG CÔ MẪN NHI</small>
         ${PARTS.map((p, i) => `<div class="it"><span><b style="color:${p.c}">${p.f}</b> <span class="zh">${i > 0 && i < 5 ? p.zh : ""}</span></span><i></i><span>${keys.filter(k => partOf(k) === i).length * 10} điểm</span></div>`).join("")}
         <div class="sum"><span class="zh">一共</span><span>${got.size * 10} điểm</span></div></div>
       <div class="rside">${gau("anmung")}<p class="zh">${D.CHEER}</p>
